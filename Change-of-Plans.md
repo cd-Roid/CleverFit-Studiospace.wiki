@@ -2,7 +2,7 @@ After a bit of more research and careful consideration ther will be two changes 
 
 ## No more Puppeteer
 
-After a hint from a friend I could find the API that my Gym uses to update. Sadly its Formatted as a html Canvas. But its still works better than scraping the website. Another plus point is that the data delivered, also gives the exact amount of people in the Gym. 
+After a hint from a friend I could find the API that my Gym uses to update. Sadly its Formatted as a html Canvas. But its still works better than scraping the website. Another plus point is that the data delivered, also gives the exact amount of people in the Gym. [Api call](https://www.clever-fit.com/de-de/fitnessstudio-in-der-naehe/clever-fit-gummersbach/?type=3002)
 
 Due to this find, i will be restructuring the the Project to parse the Canvas and deliver the exact count of people in the Gym.
 
